@@ -1,0 +1,971 @@
+{
+ "gegenereerd": "2026-11-28",
+ "start": {
+  "naam": "Gemeentehuis Zaanstad",
+  "adres": "Stadhuisplein 100, 1506MZ Zaandam",
+  "x": 116063.574,
+  "y": 494671.247,
+  "lat": 52.43844098,
+  "lon": 4.81460062
+ },
+ "vergunningen": [
+  {
+   "adres": "A F d Savornin Lohmanstr 1A, 1501NG Zaandam",
+   "bagId": "0479010000043715",
+   "x": 116924,
+   "y": 494789,
+   "lat": 52.43955969,
+   "lon": 4.82724018,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Albert Meijnsstraat 8, 1521ZN Wormerveer",
+   "bagId": "0479010000043233",
+   "x": 114123,
+   "y": 501533,
+   "lat": 52.4999661,
+   "lon": 4.78522501,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Badhuisweg 134, 1506PB Zaandam",
+   "bagId": "0479010000041628",
+   "x": 116961,
+   "y": 494274,
+   "lat": 52.4349339,
+   "lon": 4.82784278,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Barbara van Meertenstr 28, 1507XN Zaandam",
+   "bagId": "0479010000047934",
+   "x": 114845,
+   "y": 496240,
+   "lat": 52.4524515,
+   "lon": 4.79649288,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Bermuda 24, 1505XC Zaandam",
+   "bagId": "0479010000048697",
+   "x": 117936.135,
+   "y": 493819.908,
+   "lat": 52.43091973,
+   "lon": 4.8422317,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Blauwe Ring 33, 1566MS Assendelft",
+   "bagId": "0479010000037780",
+   "x": 112391,
+   "y": 500030,
+   "lat": 52.48632664,
+   "lon": 4.7599117,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Bloemstraat 38, 1502VR Zaandam",
+   "bagId": "0479010000077558",
+   "x": 117040.241,
+   "y": 495152.084,
+   "lat": 52.44283082,
+   "lon": 4.82890845,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Botenmakersstraat 80, 1506TG Zaandam",
+   "bagId": "0479010000004239",
+   "x": 116300,
+   "y": 495048,
+   "lat": 52.44184363,
+   "lon": 4.81803383,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Claude Monetstraat 30, 1506KC Zaandam",
+   "bagId": "0479010000028527",
+   "x": 115984,
+   "y": 496028,
+   "lat": 52.45062854,
+   "lon": 4.81327236,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Clusiusstraat 60, 1504HJ Zaandam",
+   "bagId": "0479010000015896",
+   "x": 118551,
+   "y": 494558,
+   "lat": 52.43759428,
+   "lon": 4.85119175,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "De Weer 107, 1503WJ Zaandam",
+   "bagId": "0479010000038983",
+   "x": 117753,
+   "y": 495803,
+   "lat": 52.44872957,
+   "lon": 4.83931853,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "De Weer 18, 1504AG Zaandam",
+   "bagId": "0479010000041430",
+   "x": 118224,
+   "y": 494313,
+   "lat": 52.4353706,
+   "lon": 4.84641005,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "De Weer 39F, 1504AH Zaandam",
+   "bagId": "0479010000081835",
+   "x": 117964.53,
+   "y": 494910.493,
+   "lat": 52.44072286,
+   "lon": 4.84252862,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Dodonaeuslaan 307, 1504KB Zaandam",
+   "bagId": "0479010000016750",
+   "x": 118342,
+   "y": 494743,
+   "lat": 52.43924296,
+   "lon": 4.84809812,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Esther de Boer v Rijkstr 22, 1507SN Zaandam",
+   "bagId": "0479010000047753",
+   "x": 115051.081,
+   "y": 495554.77,
+   "lat": 52.44630838,
+   "lon": 4.79960612,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Fagot 5, 1507TR Zaandam",
+   "bagId": "0479010000082918",
+   "x": 115583.404,
+   "y": 494707.806,
+   "lat": 52.43873521,
+   "lon": 4.80753522,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Fluitekruidweg 297, 1508AH Zaandam",
+   "bagId": "0479010000022452",
+   "x": 117413,
+   "y": 496894,
+   "lat": 52.45851124,
+   "lon": 4.83419499,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "G Molstraat 18, 1507WR Zaandam",
+   "bagId": "0479010000048575",
+   "x": 114935,
+   "y": 495985,
+   "lat": 52.45016639,
+   "lon": 4.79784731,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Jan Bestevaerstraat 88, 1541KS Koog Aan De Zaan",
+   "bagId": "0479010000118240",
+   "x": 115737.85,
+   "y": 497880.185,
+   "lat": 52.4672566,
+   "lon": 4.80943429,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Jonge Arnoldusstraat 18, 1501VT Zaandam",
+   "bagId": "0479010000069608",
+   "x": 117256,
+   "y": 494442,
+   "lat": 52.43646413,
+   "lon": 4.83216162,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Jonge Arnoldusstraat 20, 1501VT Zaandam",
+   "bagId": "0479010000076633",
+   "x": 117260.788,
+   "y": 494428.323,
+   "lat": 52.43634154,
+   "lon": 4.83223357,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Kapelhof 48, 1507VB Zaandam",
+   "bagId": "0479010000061053",
+   "x": 115547,
+   "y": 495098,
+   "lat": 52.44223929,
+   "lon": 4.80695392,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Kattegat 2, 1501AK Zaandam",
+   "bagId": "0479010000049091",
+   "x": 117205,
+   "y": 494461,
+   "lat": 52.43663137,
+   "lon": 4.83140953,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Kattegat 4, 1501AK Zaandam",
+   "bagId": "0479010000006146",
+   "x": 117199,
+   "y": 494455,
+   "lat": 52.43657703,
+   "lon": 4.83132198,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Kerkmeester 51, 1566HX Assendelft",
+   "bagId": "0479010000061023",
+   "x": 112736,
+   "y": 499765,
+   "lat": 52.48397186,
+   "lon": 4.76502405,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Klaverweg 22, 1508CR Zaandam",
+   "bagId": "0479010000016121",
+   "x": 116476,
+   "y": 496929,
+   "lat": 52.45876069,
+   "lon": 4.82040571,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Klaverweg 62, 1508CS Zaandam",
+   "bagId": "0479010000016115",
+   "x": 116449,
+   "y": 497150,
+   "lat": 52.46074493,
+   "lon": 4.81998302,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Kranenbroekhof 13, 1507KK Zaandam",
+   "bagId": "0479010000061857",
+   "x": 115318.536,
+   "y": 495923.297,
+   "lat": 52.44963978,
+   "lon": 4.80349617,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Lagendijk 50, 1541KC Koog Aan De Zaan",
+   "bagId": "0479010000007216",
+   "x": 115989,
+   "y": 497875,
+   "lat": 52.46722795,
+   "lon": 4.81313056,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Magda Janssensstraat 48, 1507SP Zaandam",
+   "bagId": "0479010000060925",
+   "x": 115004.281,
+   "y": 495586.881,
+   "lat": 52.44659354,
+   "lon": 4.79891395,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Monnickendamstraat 40, 1507JK Zaandam",
+   "bagId": "0479010000032131",
+   "x": 115476,
+   "y": 495494,
+   "lat": 52.44579305,
+   "lon": 4.805863,
+   "type": "omzetting",
+   "aantal": 2
+  },
+  {
+   "adres": "Omberstraat 32, 1503NT Zaandam",
+   "bagId": "0479010000021818",
+   "x": 117762,
+   "y": 495033,
+   "lat": 52.44181012,
+   "lon": 4.83953655,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Oostzijde 320B, 1508EV Zaandam",
+   "bagId": "0479010000010256",
+   "x": 116004,
+   "y": 496659,
+   "lat": 52.45630079,
+   "lon": 4.81349303,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Opera 17, 1507VG Zaandam",
+   "bagId": "0479010000038239",
+   "x": 115637,
+   "y": 494908,
+   "lat": 52.44053822,
+   "lon": 4.80829985,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Oranjestraat 31, 1521GH Wormerveer",
+   "bagId": "0479010000036560",
+   "x": 114245,
+   "y": 500689,
+   "lat": 52.49239023,
+   "lon": 4.78712457,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Parallelweg 38, 1541BA Koog Aan De Zaan",
+   "bagId": "0479010000100780",
+   "x": 115536.33,
+   "y": 496787.55,
+   "lat": 52.45742258,
+   "lon": 4.80659782,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Parkstraat 4, 1506WD Zaandam",
+   "bagId": "0479010000082484",
+   "x": 116363,
+   "y": 495381,
+   "lat": 52.44484077,
+   "lon": 4.81892192,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Parkstraat 64, 1506WE Zaandam",
+   "bagId": "0479010000016167",
+   "x": 116207,
+   "y": 495319,
+   "lat": 52.44427255,
+   "lon": 4.81663473,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Pinksterbloemweg 159, 1508BR Zaandam",
+   "bagId": "0479010000063954",
+   "x": 116850,
+   "y": 497146,
+   "lat": 52.46073706,
+   "lon": 4.82588333,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Prelude 67, 1507TC Zaandam",
+   "bagId": "0479010000037401",
+   "x": 115618,
+   "y": 494825,
+   "lat": 52.43979093,
+   "lon": 4.8080302,
+   "type": "omzetting",
+   "aantal": 2
+  },
+  {
+   "adres": "Prof Hugo de Vriesstraat 15, 1504ED Zaandam",
+   "bagId": "0479010000049854",
+   "x": 118540,
+   "y": 494228,
+   "lat": 52.4346278,
+   "lon": 4.85106591,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Raadhuisstraat 48, 1541JD Koog Aan De Zaan",
+   "bagId": "0479010000015335",
+   "x": 115838,
+   "y": 497311,
+   "lat": 52.46214849,
+   "lon": 4.81097463,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Schepenlaan 198, 1503HP Zaandam",
+   "bagId": "0479010000055241",
+   "x": 117379,
+   "y": 496261,
+   "lat": 52.4528201,
+   "lon": 4.83376594,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Spitsbergen 26, 1505EH Zaandam",
+   "bagId": "0479010000023023",
+   "x": 117593,
+   "y": 494312,
+   "lat": 52.43531891,
+   "lon": 4.83713165,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Stationsstraat 5, 1506DA Zaandam",
+   "bagId": "0479010000082611",
+   "x": 116543.471,
+   "y": 494994.522,
+   "lat": 52.44138016,
+   "lon": 4.8216206,
+   "type": "omzetting",
+   "aantal": 2
+  },
+  {
+   "adres": "Teakhout 135, 1507EM Zaandam",
+   "bagId": "0479010000074134",
+   "x": 115777.185,
+   "y": 494903.01,
+   "lat": 52.44050343,
+   "lon": 4.81036201,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Veeringstraat 10, 1502NL Zaandam",
+   "bagId": "0479010000007963",
+   "x": 116590,
+   "y": 496046,
+   "lat": 52.45083313,
+   "lon": 4.82218425,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Wandelweg 115, 1521AD Wormerveer",
+   "bagId": "0479010000044001",
+   "x": 115483,
+   "y": 499907,
+   "lat": 52.48545323,
+   "lon": 4.80544457,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Westzijde 211D, 1506GD Zaandam",
+   "bagId": "0479010000039435",
+   "x": 116213,
+   "y": 496150,
+   "lat": 52.45174122,
+   "lon": 4.8166267,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Westzijde 237D, 1506GE Zaandam",
+   "bagId": "0479010000020342",
+   "x": 116027,
+   "y": 496283,
+   "lat": 52.4529233,
+   "lon": 4.81387518,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Westzijde 278, 1506GJ Zaandam",
+   "bagId": "0479010000038147",
+   "x": 116374,
+   "y": 496048,
+   "lat": 52.45083592,
+   "lon": 4.81900675,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Westzijde 45, 1506EB Zaandam",
+   "bagId": "0479010000061044",
+   "x": 116506,
+   "y": 495139,
+   "lat": 52.44267596,
+   "lon": 4.82105293,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Zuiddijk 146, 1501CR Zaandam",
+   "bagId": "0479010000038587",
+   "x": 117271,
+   "y": 494261,
+   "lat": 52.4348385,
+   "lon": 4.83240257,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Zuiddijk 318, 1505DE Zaandam",
+   "bagId": "0479010000036296",
+   "x": 117552,
+   "y": 493797,
+   "lat": 52.43068775,
+   "lon": 4.83658633,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Zuiddijk 320, 1505DE Zaandam",
+   "bagId": "0479010000038582",
+   "x": 117554,
+   "y": 493789,
+   "lat": 52.43061599,
+   "lon": 4.83661663,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Zuiddijk 356, 1505HD Zaandam",
+   "bagId": "0479010000036745",
+   "x": 117614,
+   "y": 493689,
+   "lat": 52.42972137,
+   "lon": 4.83750996,
+   "type": "omzetting",
+   "aantal": 2
+  },
+  {
+   "adres": "Zuiddijk 56, 1501CN Zaandam",
+   "bagId": "0479010000081184",
+   "x": 117130,
+   "y": 494573.286,
+   "lat": 52.43763532,
+   "lon": 4.83029397,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Zuiddijk 92, 1501CN Zaandam",
+   "bagId": "0479010000021501",
+   "x": 117204,
+   "y": 494472,
+   "lat": 52.43673016,
+   "lon": 4.83139358,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Zuiddijk 93A, 1501CD Zaandam",
+   "bagId": "0479010000059735",
+   "x": 117094,
+   "y": 494646,
+   "lat": 52.43828632,
+   "lon": 4.82975636,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Zuiderhoofdstraat 46A, 1561AN Krommenie",
+   "bagId": "0479010000006781",
+   "x": 112948,
+   "y": 501343,
+   "lat": 52.49816953,
+   "lon": 4.76794613,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "Zuidervaart 41, 1504BC Zaandam",
+   "bagId": "0479010000041241",
+   "x": 118599,
+   "y": 493963,
+   "lat": 52.43225013,
+   "lon": 4.85196226,
+   "type": "omzetting",
+   "aantal": 1
+  },
+  {
+   "adres": "A F d Savornin Lohmanstr 4A, 1501NH Zaandam",
+   "bagId": "0479010000117020",
+   "x": 116953.309,
+   "y": 494791.902,
+   "lat": 52.4395878,
+   "lon": 4.82767087,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Blauwe Ring 97A, 1566MX Assendelft",
+   "bagId": "0479010000124241",
+   "x": 112308.127,
+   "y": 499721.265,
+   "lat": 52.48354561,
+   "lon": 4.75873116,
+   "type": "woningvorming",
+   "aantal": 2
+  },
+  {
+   "adres": "De Kiel 2, 1502GL Zaandam",
+   "bagId": "benaderd-1502GL-2",
+   "x": 116669.295,
+   "y": 495360.11466666666,
+   "lat": 52.44467458333333,
+   "lon": 4.823429166666667,
+   "benaderd": true,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "De Weer 14, 1504AG Zaandam",
+   "bagId": "benaderd-1504AG-14",
+   "x": 118232.16633333334,
+   "y": 494286.79366666666,
+   "lat": 52.43513562333333,
+   "lon": 4.846533009999999,
+   "benaderd": true,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "De Weer 23, 1504AH Zaandam",
+   "bagId": "0479010000122400",
+   "x": 118175.714,
+   "y": 494417.479,
+   "lat": 52.43630632,
+   "lon": 4.84568855,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Dorpsstraat 1054, 1566JM Assendelft",
+   "bagId": "0479010000132940",
+   "x": 112630.213,
+   "y": 500693.972,
+   "lat": 52.49231226,
+   "lon": 4.763349,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Dubbelebuurt 6, 1521DC Wormerveer",
+   "bagId": "0479010000045056",
+   "x": 115315,
+   "y": 500244,
+   "lat": 52.48846968,
+   "lon": 4.80293141,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Frans Halsstraat 27, 1506LD Zaandam",
+   "bagId": "0479010000009822",
+   "x": 115879.198,
+   "y": 496237.389,
+   "lat": 52.45250286,
+   "lon": 4.81170631,
+   "type": "woningvorming",
+   "aantal": 2
+  },
+  {
+   "adres": "Galjoenstraat 117, 1503AR Zaandam",
+   "bagId": "0479010000133440",
+   "x": 118147.457,
+   "y": 495191.672,
+   "lat": 52.44326218,
+   "lon": 4.84518785,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Gedempte Gracht 8A, 1506CE Zaandam",
+   "bagId": "0479010000013670",
+   "x": 116617,
+   "y": 494825,
+   "lat": 52.43986181,
+   "lon": 4.82272137,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Golofkinstraat 80, 1506RK Zaandam",
+   "bagId": "0479010000129400",
+   "x": 116561.387,
+   "y": 494594.441,
+   "lat": 52.43778586,
+   "lon": 4.82192999,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Hermesstraat 2E, 1561PL Krommenie",
+   "bagId": "0479010000121060",
+   "x": 113317.929,
+   "y": 502100.292,
+   "lat": 52.50500354,
+   "lon": 4.77329885,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Hof van Blois 1A, 1508XW Zaandam",
+   "bagId": "0479010000120980",
+   "x": 116419.408,
+   "y": 496253.706,
+   "lat": 52.45268781,
+   "lon": 4.81965097,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Hogendijk 112, 1506AK Zaandam",
+   "bagId": "benaderd-1506AK-112",
+   "x": 116612.76275000001,
+   "y": 494442.682,
+   "lat": 52.436425584999995,
+   "lon": 4.822702875,
+   "benaderd": true,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Hoogstraat 19A, 1541KW Koog Aan De Zaan",
+   "bagId": "0479010000129361",
+   "x": 115903.145,
+   "y": 498103.667,
+   "lat": 52.46927686,
+   "lon": 4.81184047,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Jan Bestevaerstraat 88, 1541KS Koog Aan De Zaan",
+   "bagId": "0479010000118240",
+   "x": 115737.85,
+   "y": 497880.185,
+   "lat": 52.4672566,
+   "lon": 4.80943429,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Krommenieerpad 76A, 1521HB Wormerveer",
+   "bagId": "0479010000132460",
+   "x": 114414.069,
+   "y": 500901.632,
+   "lat": 52.49431371,
+   "lon": 4.78958798,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Marktstraat 1B, 1521DW Wormerveer",
+   "bagId": "0479010000123822",
+   "x": 114494.642,
+   "y": 500740.952,
+   "lat": 52.49287566,
+   "lon": 4.79079383,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Marktstraat 4, 1521DZ Wormerveer",
+   "bagId": "0479010000115620",
+   "x": 114514.159,
+   "y": 500767.74,
+   "lat": 52.49311784,
+   "lon": 4.79107794,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Noorderhoofdstraat 37A, 1561AS Krommenie",
+   "bagId": "0479010000126000",
+   "x": 113049.83,
+   "y": 501649.056,
+   "lat": 52.50092784,
+   "lon": 4.76940714,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Ooievaarstraat 18, 1506XM Zaandam",
+   "bagId": "0479010000120880",
+   "x": 116288.043,
+   "y": 495518.519,
+   "lat": 52.44607137,
+   "lon": 4.81780359,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Oostzijde 28B A, 1502BG Zaandam",
+   "bagId": "0479010000059054",
+   "x": 116825,
+   "y": 495052,
+   "lat": 52.4419164,
+   "lon": 4.82575433,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Opera 25, 1507VG Zaandam",
+   "bagId": "0479010000123801",
+   "x": 115627.166,
+   "y": 494926.789,
+   "lat": 52.44070637,
+   "lon": 4.80815302,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "P Jelles Troelstraln 4, 1505WG Zaandam",
+   "bagId": "0479010000121000",
+   "x": 117683.363,
+   "y": 493798.016,
+   "lat": 52.43070583,
+   "lon": 4.83851764,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Parkstraat 25, 1506WB Zaandam",
+   "bagId": "benaderd-1506WB-25",
+   "x": 116212.32789999999,
+   "y": 495281.18049999996,
+   "lat": 52.443933042000005,
+   "lon": 4.8167174699999995,
+   "benaderd": true,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Reeelenstraat 2, 1541CT Koog Aan De Zaan",
+   "bagId": "benaderd-1541CT-2",
+   "x": 115832.766,
+   "y": 497103.03725,
+   "lat": 52.4602791525,
+   "lon": 4.81092197,
+   "benaderd": true,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Rosmolenstraat 36, 1502PA Zaandam",
+   "bagId": "0479010000134000",
+   "x": 116849.68,
+   "y": 495577.019,
+   "lat": 52.44663651,
+   "lon": 4.82605747,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Vaartdijk 20C, 1566PM Assendelft",
+   "bagId": "benaderd-1566PM-20C",
+   "x": 112665.394,
+   "y": 497715.46550000005,
+   "lat": 52.465547365,
+   "lon": 4.76424424,
+   "benaderd": true,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Vinkenstraat 3C, 1506CL Zaandam",
+   "bagId": "0479010000118080",
+   "x": 116588.641,
+   "y": 494831.608,
+   "lat": 52.43991921,
+   "lon": 4.82230357,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Vinkenstraat 70, 1506CN Zaandam",
+   "bagId": "benaderd-1506CN-70",
+   "x": 116375.5895,
+   "y": 494791.21849999996,
+   "lat": 52.439541250000005,
+   "lon": 4.81917511,
+   "benaderd": true,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Vlusch 18B, 1561PN Krommenie",
+   "bagId": "0479010000118260",
+   "x": 113288.49,
+   "y": 502136.798,
+   "lat": 52.50532937,
+   "lon": 4.77286073,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Wilgenstraat 10, 1505TE Zaandam",
+   "bagId": "0479010000121700",
+   "x": 117593.416,
+   "y": 493891.195,
+   "lat": 52.43153711,
+   "lon": 4.83718475,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Zaanweg 10, 1521DH Wormerveer",
+   "bagId": "benaderd-1521DH-10",
+   "x": 115213.74875,
+   "y": 500335.6575,
+   "lat": 52.489286055,
+   "lon": 4.80142987,
+   "benaderd": true,
+   "type": "woningvorming",
+   "aantal": 1
+  },
+  {
+   "adres": "Zaanweg 115C 1, 1521DR Wormerveer",
+   "bagId": "0479010000103880",
+   "x": 114491.183,
+   "y": 500610.541,
+   "lat": 52.49170341,
+   "lon": 4.79075871,
+   "type": "woningvorming",
+   "aantal": 1
+  }
+ ]
+}

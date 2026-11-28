@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zaanstad – omzettings- en woningvormingsvergunningen</title>
+  <link rel="stylesheet" href="lib/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Omzettings- en woningvormingsvergunningen in Zaanstad</h1>
+    <p>Klik op de kaart om het huisje te verplaatsen. De pijlen wijzen naar de 3 dichtstbijzijnde omzettings- en de 2 dichtstbijzijnde woningvormingsvergunningen.</p>
+  </header>
+  <main>
+    <div id="map" aria-label="Kaart van Zaanstad"></div>
+    <aside id="panel">
+      <section>
+        <h2>Gekozen plek</h2>
+        <p id="origin-name"></p>
+        <p id="origin-address" class="muted"></p>
+        <p id="origin-coords" class="muted"></p>
+        <button id="reset" type="button">Terug naar het gemeentehuis</button>
+      </section>
+      <section>
+        <h2>Dichtstbijzijnde vergunningen</h2>
+        <ol id="results"></ol>
+        <p id="verdict"></p>
+      </section>
+      <section>
+        <h2>Legenda</h2>
+        <ul class="legend">
+          <li><span class="dot omzetting"></span> Omzettingsvergunning</li>
+          <li><span class="dot woningvorming"></span> Woningvormingsvergunning</li>
+          <li><span class="chip near">≤ 100 m</span> binnen de straal van 100 m</li>
+          <li><span class="chip far">&gt; 100 m</span> buiten de straal van 100 m</li>
+        </ul>
+      </section>
+      <section class="small muted">
+        <h2>Berekening</h2>
+        <p>Afstand = hemelsbrede afstand (rechte lijn) in het Rijksdriehoeksstelsel (EPSG:28992), afgerond op hele meters. Dit volgt de Huisvestingsverordening gemeente Zaanstad 2025 (art. 3.3.1a/b en toelichting): een cirkel met een straal van 100 meter rond de aanvraag.</p>
+        <p>Let op: de verordening meet vanaf het midden van het pand. Deze kaart gebruikt het BAG-adrespunt van elk adres; dat kan enkele meters afwijken. Adressen met <em>(benaderd)</em> bestaan in de BAG alleen met letter of toevoeging (bijv. 2A, 2B); daarvan is het gemiddelde punt gebruikt.</p>
+        <p>Dit is een indicatie op het afstandscriterium. Andere weigeringsgronden (zoals het maximum van 10% in een appartementencomplex) zijn niet beoordeeld.</p>
+        <p id="meta"></p>
+      </section>
+    </aside>
+  </main>
+  <script src="lib/leaflet.js"></script>
+  <script src="lib/proj4.js"></script>
+  <script src="data/data.js"></script>
+  <script src="geo.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
