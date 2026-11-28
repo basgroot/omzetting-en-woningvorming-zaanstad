@@ -1,10 +1,16 @@
 # Zaanstad – omzettings- en woningvormingsvergunningen
 
 Statische website met een kaart van de verleende omzettings- en woningvormingsvergunningen.
-Klik op de kaart om het huisje te verplaatsen. Vanaf die plek worden de 3 dichtstbijzijnde
+Klik op de kaart om de afstand te bepalen. Vanaf die plek worden de 3 dichtstbijzijnde
 omzettings- en de 2 dichtstbijzijnde woningvormingsvergunningen getoond, met pijl en afstand.
 
 ## Gebruiken
+
+Open [de kaart](https://basgroot.github.io/omzetting-en-woningvorming-zaanstad/) om de verleende vergunningen te bekijken en om het afstandscriterium te toetsen.
+
+Disclaimer: de kaart kan verouderde gegevens bevatten. Gebruik op eigen risico.
+
+Zelf:
 
 ```
 python3 -m http.server 8123
